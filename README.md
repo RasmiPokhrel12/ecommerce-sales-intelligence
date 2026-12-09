@@ -6,19 +6,20 @@ An end-to-end **Data Engineering, Data Analytics, and Machine Learning** portfol
 
 ## 🏗️ System Architecture
 
-```text
-[Raw Kaggle CSVs (9 Tables)]
-          │
-          ▼  (Python Automated ETL: Validation, Cleaning & Deduplication)
-[PostgreSQL Operational Schema (3NF with Primary/Foreign Keys & Indexes)]
-          │
-          ▼  (SQL Data Warehouse Transformation)
-[Star Schema Warehouse: fact_sales, dim_customers, dim_products, dim_date]
-          │
-          ├──────────────────────────────────┐
-          ▼                                  ▼
-[Power BI Executive Dashboard]     [Scikit-Learn ML Models]
-(Revenue Trends, Categories, KPIs) (Delivery Days & Bad Review Risk)
+```mermaid
+flowchart TD
+    A["📦 Raw Data Layer<br/>(9 Kaggle Olist CSV Tables)"] --> B["⚙️ Automated ETL Pipeline<br/>(Python, Pandas, Logging & Schema Validation)"]
+    B --> C["🗄️ Operational Database (3NF)<br/>(PostgreSQL with Primary/Foreign Keys & Indexes)"]
+    C --> D["⭐ Data Warehouse (Star Schema)<br/>(fact_sales, dim_customers, dim_products, dim_date)"]
+    D --> E["📊 Business Intelligence<br/>(Power BI Executive Dashboard & KPIs)"]
+    D --> F["🤖 Predictive Modeling<br/>(Scikit-Learn: Delivery Days & Review Risk)"]
+
+    style A fill:#f4f6f9,stroke:#4a6fa5,stroke-width:2px,color:#1a1a1a
+    style B fill:#e8f1fa,stroke:#2b5c8f,stroke-width:2px,color:#1a1a1a
+    style C fill:#e6f4ea,stroke:#2e7d32,stroke-width:2px,color:#1a1a1a
+    style D fill:#fff8e1,stroke:#f57f17,stroke-width:2px,color:#1a1a1a
+    style E fill:#f3e5f5,stroke:#6a1b9a,stroke-width:2px,color:#1a1a1a
+    style F fill:#ffebee,stroke:#c62828,stroke-width:2px,color:#1a1a1a
 ```
 
 ---
