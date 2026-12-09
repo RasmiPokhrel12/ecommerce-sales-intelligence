@@ -1,0 +1,12 @@
+# Secrets & Environment Variables
+.env
+
+# Virtual Environment
+venv/
+
+# Raw & Processed Data Files (Too large for GitHub; instructions in README)
+data/
+
+# Jupyter Checkpoints & Python Cache
+.ipynb_checkpoints/
+__pycache__/
