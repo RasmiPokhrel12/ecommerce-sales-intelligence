@@ -78,7 +78,7 @@ ecommerce-sales-intelligence/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+  git clone https://github.com
    cd ecommerce-sales-intelligence
    ```
 2. **Create and activate a virtual environment:**
